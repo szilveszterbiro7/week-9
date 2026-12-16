@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://lonuw65jfo31"]
+
+[ext_resource type="Texture2D" uid="uid://03jlukmdu7cf" path="res://Assets/background.png" id="1_8ffim"]
+[ext_resource type="PackedScene" uid="uid://dklvbvblyj0xr" path="res://Scenes/player.tscn" id="1_vk57k"]
+
+[node name="Level1" type="Node2D" unique_id=995067040]
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=931555054]
+offset_left = -1648.0
+offset_top = -1022.0
+offset_right = 1984.0
+offset_bottom = 992.0
+texture = ExtResource("1_8ffim")
+
+[node name="Player" parent="." unique_id=224601864 instance=ExtResource("1_vk57k")]
