@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://03jlukmdu7cf" path="res://Assets/background.png" id="1_8ffim"]
 [ext_resource type="PackedScene" uid="uid://dklvbvblyj0xr" path="res://Scenes/player.tscn" id="1_vk57k"]
+[ext_resource type="PackedScene" uid="uid://2ugurd8xwsjr" path="res://Scenes/alien.tscn" id="3_xfk5q"]
 
 [node name="Level1" type="Node2D" unique_id=995067040]
 
@@ -13,3 +14,6 @@ offset_bottom = 992.0
 texture = ExtResource("1_8ffim")
 
 [node name="Player" parent="." unique_id=224601864 instance=ExtResource("1_vk57k")]
+
+[node name="Alien" parent="." unique_id=135784069 instance=ExtResource("3_xfk5q")]
+position = Vector2(741, -352)
