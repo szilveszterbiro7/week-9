@@ -2,11 +2,19 @@ extends CharacterBody2D
 
 
 @export var speed=300
-@export var cooldown=3
+@export var cooldown=3.0
+@export var max_health=3
+
+@onready var health_label=$HUD/Health
 
 var bullet_s=preload("res://Scenes/bullet.tscn")
 var cooldown_left=0
+var health=3
+var invincible=false
 
+func _ready():
+	health=max_health
+	update_health()
 func _draw():
 	draw_circle(Vector2.ZERO,12,Color.BLUE)
 	var progress=1-cooldown_left/cooldown
@@ -29,3 +37,23 @@ func shoot():
 	bullet.direction=direction
 	cooldown_left=cooldown
 	queue_redraw()
+func damage():
+	if invincible:
+		return
+	health-=1
+	update_health()
+	invincible=true
+	print("Health: ",health)
+	if health<=0:
+		get_tree().call_deferred("reload_current_scene")
+		return
+	for i in range(5):
+		modulate.a=0.3
+		await get_tree().create_timer(0.15).timeout
+		modulate.a=1
+		await get_tree().create_timer(0.15).timeout
+	invincible=false
+func update_health():
+	health_label.text=""
+	for i in range(health):
+		health_label.text+="♥"

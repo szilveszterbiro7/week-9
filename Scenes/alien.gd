@@ -26,3 +26,8 @@ func _physics_process(_delta):
 		var direction=global_position.direction_to(player.global_position)
 		velocity=direction*speed
 		move_and_slide()
+		for i in range(get_slide_collision_count()):
+			var collision=get_slide_collision(i)
+			var body=collision.get_collider()
+			if body.is_in_group("player"):
+				body.damage()

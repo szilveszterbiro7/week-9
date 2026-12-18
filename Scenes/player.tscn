@@ -12,3 +12,16 @@ script = ExtResource("1_v0iea")
 shape = SubResource("CircleShape2D_v0iea")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=696934666]
+
+[node name="HUD" type="CanvasLayer" parent="." unique_id=1734781931]
+
+[node name="Health" type="Label" parent="HUD" unique_id=1446553554]
+offset_left = 63.0
+offset_top = 28.0
+offset_right = 158.0
+offset_bottom = 77.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_colors/font_shadow_color = Color(0.09019608, 0, 0, 0)
+theme_override_colors/font_outline_color = Color(0.08627451, 0, 0, 1)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 45

@@ -15,5 +15,5 @@ texture = ExtResource("1_8ffim")
 
 [node name="Player" parent="." unique_id=224601864 instance=ExtResource("1_vk57k")]
 
-[node name="Alien" parent="." unique_id=135784069 instance=ExtResource("3_xfk5q")]
+[node name="Alien" parent="." unique_id=135784069 groups=["alien"] instance=ExtResource("3_xfk5q")]
 position = Vector2(741, -352)
