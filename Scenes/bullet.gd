@@ -20,3 +20,6 @@ func _on_body_entered(body):
 	if body.is_in_group("alien") and not is_queued_for_deletion():
 		body.queue_free()
 		queue_free()
+	if body is StaticBody2D:
+		queue_free()
+		
