@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://dfd6iwdvyg8ra"]
+
+[ext_resource type="Script" uid="uid://cqea43q6ot7wf" path="res://Scenes/scrap.gd" id="1_itaa7"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ce5me"]
+
+[node name="Scrap" type="Area2D" unique_id=624316931]
+script = ExtResource("1_itaa7")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=878777898]
+shape = SubResource("RectangleShape2D_ce5me")

@@ -6,15 +6,19 @@ extends CharacterBody2D
 @export var max_health=3
 
 @onready var health_label=$HUD/Health
+@onready var scrap_label=$HUD/Scrap
 
 var bullet_s=preload("res://Scenes/bullet.tscn")
 var cooldown_left=0
 var health=3
 var invincible=false
+var scraps=0
+var required_scrap=5
 
 func _ready():
 	health=max_health
 	update_health()
+	update_scraps()
 func _draw():
 	draw_circle(Vector2.ZERO,12,Color.BLUE)
 	var progress=1-cooldown_left/cooldown
@@ -57,3 +61,8 @@ func update_health():
 	health_label.text=""
 	for i in range(health):
 		health_label.text+="♥"
+func  update_scraps():
+	scrap_label.text="SCRAP "+str(scraps)+"/"+str(required_scrap)
+func collect_scrap():
+	scraps+=1
+	update_scraps()

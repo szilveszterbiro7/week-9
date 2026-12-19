@@ -3,6 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://03jlukmdu7cf" path="res://Assets/background.png" id="1_8ffim"]
 [ext_resource type="PackedScene" uid="uid://dklvbvblyj0xr" path="res://Scenes/player.tscn" id="1_vk57k"]
 [ext_resource type="PackedScene" uid="uid://2ugurd8xwsjr" path="res://Scenes/alien.tscn" id="3_xfk5q"]
+[ext_resource type="PackedScene" uid="uid://dfd6iwdvyg8ra" path="res://Scenes/scrap.tscn" id="4_7p6j4"]
 
 [node name="Level1" type="Node2D" unique_id=995067040]
 
@@ -17,3 +18,18 @@ texture = ExtResource("1_8ffim")
 
 [node name="Alien" parent="." unique_id=135784069 groups=["alien"] instance=ExtResource("3_xfk5q")]
 position = Vector2(741, -352)
+
+[node name="Scrap" parent="." unique_id=624316931 instance=ExtResource("4_7p6j4")]
+position = Vector2(140, -191)
+
+[node name="Scrap2" parent="." unique_id=155906176 instance=ExtResource("4_7p6j4")]
+position = Vector2(467, 80)
+
+[node name="Scrap3" parent="." unique_id=133996323 instance=ExtResource("4_7p6j4")]
+position = Vector2(102, 152)
+
+[node name="Scrap4" parent="." unique_id=1239139704 instance=ExtResource("4_7p6j4")]
+position = Vector2(-170, 151)
+
+[node name="Scrap5" parent="." unique_id=848138262 instance=ExtResource("4_7p6j4")]
+position = Vector2(-239, -47)
