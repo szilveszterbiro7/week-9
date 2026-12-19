@@ -63,6 +63,9 @@ func update_health():
 		health_label.text+="♥"
 func  update_scraps():
 	scrap_label.text="SCRAP "+str(scraps)+"/"+str(required_scrap)
+	if scraps>=required_scrap:
+		scrap_label.text="RETURN TO SHIP"
+		scrap_label.modulate=Color.GREEN
 func collect_scrap():
 	scraps+=1
 	update_scraps()

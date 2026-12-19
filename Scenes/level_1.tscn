@@ -4,6 +4,15 @@
 [ext_resource type="PackedScene" uid="uid://dklvbvblyj0xr" path="res://Scenes/player.tscn" id="1_vk57k"]
 [ext_resource type="PackedScene" uid="uid://2ugurd8xwsjr" path="res://Scenes/alien.tscn" id="3_xfk5q"]
 [ext_resource type="PackedScene" uid="uid://dfd6iwdvyg8ra" path="res://Scenes/scrap.tscn" id="4_7p6j4"]
+[ext_resource type="PackedScene" uid="uid://ifucd54pvqbq" path="res://Scenes/ship.tscn" id="5_6444e"]
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_ce5me"]
+a = Vector2(-5, 652)
+b = Vector2(-7, -831)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_2tox5"]
+a = Vector2(-376, 1)
+b = Vector2(2438, 5)
 
 [node name="Level1" type="Node2D" unique_id=995067040]
 
@@ -15,21 +24,63 @@ offset_bottom = 992.0
 texture = ExtResource("1_8ffim")
 
 [node name="Player" parent="." unique_id=224601864 instance=ExtResource("1_vk57k")]
+position = Vector2(-446, 240)
 
 [node name="Alien" parent="." unique_id=135784069 groups=["alien"] instance=ExtResource("3_xfk5q")]
-position = Vector2(741, -352)
+position = Vector2(232, 158)
 
 [node name="Scrap" parent="." unique_id=624316931 instance=ExtResource("4_7p6j4")]
 position = Vector2(140, -191)
 
 [node name="Scrap2" parent="." unique_id=155906176 instance=ExtResource("4_7p6j4")]
-position = Vector2(467, 80)
+position = Vector2(878, 157)
 
 [node name="Scrap3" parent="." unique_id=133996323 instance=ExtResource("4_7p6j4")]
-position = Vector2(102, 152)
+position = Vector2(45, -85)
 
 [node name="Scrap4" parent="." unique_id=1239139704 instance=ExtResource("4_7p6j4")]
-position = Vector2(-170, 151)
+position = Vector2(405, -96)
 
 [node name="Scrap5" parent="." unique_id=848138262 instance=ExtResource("4_7p6j4")]
-position = Vector2(-239, -47)
+position = Vector2(308, -141)
+
+[node name="Ship" parent="." unique_id=1192658267 instance=ExtResource("5_6444e")]
+position = Vector2(-595, 309)
+
+[node name="Label" type="Label" parent="." unique_id=993363628]
+offset_left = -430.0
+offset_top = 316.0
+offset_right = -169.0
+offset_bottom = 389.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 3
+theme_override_constants/shadow_offset_y = 3
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 25
+text = "Find all 5 scraps to\\repair your spaceship"
+paragraph_separator = "\\"
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1052384789]
+position = Vector2(-26, -215)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1636548562]
+position = Vector2(-947, 224)
+shape = SubResource("SegmentShape2D_ce5me")
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="." unique_id=83506471]
+position = Vector2(2057, -230)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D2" unique_id=615198351]
+position = Vector2(-947, 224)
+shape = SubResource("SegmentShape2D_ce5me")
+
+[node name="StaticBody2D3" type="StaticBody2D" parent="." unique_id=1294648347]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D3" unique_id=292962432]
+position = Vector2(-934, 632)
+shape = SubResource("SegmentShape2D_2tox5")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D3" unique_id=608784901]
+position = Vector2(-970, -756)
+shape = SubResource("SegmentShape2D_2tox5")

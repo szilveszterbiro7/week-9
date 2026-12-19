@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://ifucd54pvqbq"]
+
+[ext_resource type="Script" uid="uid://cbl4hyid8ckmd" path="res://Scenes/ship.gd" id="1_4qyt1"]
+[ext_resource type="Texture2D" uid="uid://bybxwncf7rq4n" path="res://Assets/ship.png" id="2_xxxu3"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ce5me"]
+radius = 132.0606
+
+[node name="Ship" type="Area2D" unique_id=1192658267]
+script = ExtResource("1_4qyt1")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=775066163]
+position = Vector2(-1.5258789e-05, -1.5258789e-05)
+scale = Vector2(-0.6276688, -0.61045116)
+texture = ExtResource("2_xxxu3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=77930827]
+shape = SubResource("CircleShape2D_ce5me")
+
+[node name="Label" type="Label" parent="." unique_id=1975847858]
+offset_left = -136.0
+offset_top = -186.0
+offset_right = 152.0
+offset_bottom = -134.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 3
+theme_override_constants/shadow_offset_y = 3
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 35
