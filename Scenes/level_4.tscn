@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://2ugurd8xwsjr" path="res://Scenes/alien.tscn" id="4_7huqf"]
 [ext_resource type="PackedScene" uid="uid://dfd6iwdvyg8ra" path="res://Scenes/scrap.tscn" id="5_di0d6"]
 [ext_resource type="PackedScene" uid="uid://ifucd54pvqbq" path="res://Scenes/ship.tscn" id="6_54c2w"]
+[ext_resource type="PackedScene" uid="uid://6utl75fsd7jr" path="res://Scenes/victory.tscn" id="7_wk15n"]
 
 [sub_resource type="SegmentShape2D" id="SegmentShape2D_ce5me"]
 a = Vector2(-8, 1041)
@@ -163,6 +164,7 @@ position = Vector2(1242, -859)
 
 [node name="Ship" parent="." unique_id=1192658267 instance=ExtResource("6_54c2w")]
 position = Vector2(-1309, 738)
+next_level = ExtResource("7_wk15n")
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1052384789]
 position = Vector2(-26, -215)

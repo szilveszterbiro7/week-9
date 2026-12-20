@@ -36,6 +36,7 @@ func _on_body_exited(body):
 	if body.is_in_group("player"):
 		label.text=""
 func complete_level():
+	SoundManager.play(SoundManager.complete)
 	if completed:
 		return
 	completed=true

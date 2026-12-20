@@ -1,0 +1,89 @@
+[gd_scene format=3 uid="uid://6utl75fsd7jr"]
+
+[ext_resource type="Texture2D" uid="uid://hrldy41dcknm" path="res://Assets/victory.png" id="1_1fp7o"]
+[ext_resource type="Script" uid="uid://cgci2617f87xe" path="res://Scenes/victory.gd" id="1_pyhgl"]
+
+[node name="Victory" type="Control" unique_id=332426103]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_pyhgl")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=319472212]
+layout_mode = 0
+offset_left = -4.0
+offset_top = -46.0
+offset_right = 1148.0
+offset_bottom = 570.0
+texture = ExtResource("1_1fp7o")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1577163486]
+layout_mode = 0
+offset_top = 423.0
+offset_right = 1155.0
+offset_bottom = 650.0
+color = Color(0, 0.13725491, 0.38431373, 0.8039216)
+
+[node name="Title" type="Label" parent="." unique_id=495699702]
+layout_mode = 0
+offset_top = 427.0
+offset_right = 1155.0
+offset_bottom = 500.0
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_colors/font_shadow_color = Color(0, 0.12156863, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 6
+theme_override_constants/shadow_offset_y = 6
+theme_override_constants/outline_size = 12
+theme_override_font_sizes/font_size = 40
+text = "MISSION COMPLETE"
+horizontal_alignment = 1
+
+[node name="Label" type="Label" parent="." unique_id=393189953]
+layout_mode = 0
+offset_top = 489.0
+offset_right = 1149.0
+offset_bottom = 566.0
+
+[node name="PlayAgain" type="Button" parent="." unique_id=54778148]
+layout_mode = 0
+offset_left = 29.0
+offset_top = 577.0
+offset_right = 314.0
+offset_bottom = 628.0
+theme_override_colors/font_color = Color(0.10797911, 0.35666376, 0.35686848, 1)
+theme_override_colors/font_focus_color = Color(0.04066716, 0.71947795, 0.71951264, 1)
+theme_override_colors/font_pressed_color = Color(0, 0.7384957, 0.740568, 1)
+theme_override_colors/font_hover_color = Color(0.084744565, 0.6129272, 0.61366004, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0.7245438, 0.72706896, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 30
+text = "PLAY AGAIN"
+
+[node name="MainMenu" type="Button" parent="." unique_id=1569564148]
+layout_mode = 0
+offset_left = 432.0
+offset_top = 574.0
+offset_right = 738.0
+offset_bottom = 627.0
+theme_override_colors/font_color = Color(0, 0.65882355, 0.38039216, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 30
+text = "MAIN MENU"
+
+[node name="Exit" type="Button" parent="." unique_id=1563796791]
+layout_mode = 0
+offset_left = 846.0
+offset_top = 574.0
+offset_right = 1115.0
+offset_bottom = 627.0
+theme_override_colors/font_color = Color(0.5211401, 0.5211409, 0.52114016, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 30
+text = "EXIT"

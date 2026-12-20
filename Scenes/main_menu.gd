@@ -23,6 +23,7 @@ func controls():
 	$Back.grab_focus()
 func exit():
 	SoundManager.play(SoundManager.click)
+	await get_tree().create_timer(0.3).timeout
 	get_tree().quit()
 func back():
 	SoundManager.play(SoundManager.click)
