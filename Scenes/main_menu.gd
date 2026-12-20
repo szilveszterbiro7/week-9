@@ -12,7 +12,7 @@ func _ready():
 	$Play.grab_focus()
 func play():
 	SoundManager.play(SoundManager.click)
-	get_tree().change_scene_to_file("res://Scenes/level_1.tscn")
+	get_tree().change_scene_to_file("res://Scenes/intro.tscn")
 func controls():
 	SoundManager.play(SoundManager.click)
 	$Play.hide()

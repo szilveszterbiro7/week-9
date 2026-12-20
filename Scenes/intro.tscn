@@ -1,0 +1,56 @@
+[gd_scene format=3 uid="uid://cc42o487ht2x6"]
+
+[ext_resource type="Script" uid="uid://c5k5r8a2yvit2" path="res://intro.gd" id="1_b226h"]
+
+[node name="Intro" type="Control" unique_id=1805383921]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_b226h")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=416197261]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 647.0
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1684657053]
+layout_mode = 0
+offset_top = 535.0
+offset_right = 1153.0
+offset_bottom = 650.0
+color = Color(0.003921569, 0.15686275, 0.32156864, 0.7294118)
+
+[node name="Title" type="Label" parent="." unique_id=1944347789]
+layout_mode = 0
+offset_top = 540.0
+offset_right = 451.0
+offset_bottom = 570.0
+theme_override_colors/font_color = Color(0.550189, 0.51993734, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 10
+theme_override_font_sizes/font_size = 25
+
+[node name="Text" type="Label" parent="." unique_id=1489597633]
+layout_mode = 0
+offset_top = 576.0
+offset_right = 931.0
+offset_bottom = 645.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+
+[node name="Continue" type="Button" parent="." unique_id=766461998]
+layout_mode = 0
+offset_left = 937.0
+offset_top = 602.0
+offset_right = 1150.0
+offset_bottom = 646.0
+theme_override_colors/font_color = Color(0.3254902, 0.8745098, 0.8745098, 1)
+theme_override_colors/font_pressed_color = Color(0, 0.26666668, 0.6156863, 1)
+theme_override_colors/font_hover_color = Color(0.032936018, 0.52977866, 0.5300137, 1)
+theme_override_colors/font_hover_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 25
+text = "CONTINUE"
