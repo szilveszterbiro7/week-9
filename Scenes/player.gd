@@ -79,7 +79,7 @@ func damage():
 func update_health():
 	health_label.text=""
 	for i in range(health):
-		health_label.text+="♥"
+		health_label.text+="."
 func  update_scraps():
 	scrap_label.text="SCRAP "+str(scraps)+"/"+str(required_scrap)
 	if scraps>=required_scrap:
