@@ -6,7 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://2ugurd8xwsjr" path="res://Scenes/alien.tscn" id="4_5rvg2"]
 [ext_resource type="PackedScene" uid="uid://dfd6iwdvyg8ra" path="res://Scenes/scrap.tscn" id="5_jtv8s"]
 [ext_resource type="PackedScene" uid="uid://ifucd54pvqbq" path="res://Scenes/ship.tscn" id="6_c81s1"]
-[ext_resource type="PackedScene" uid="uid://k5erprnci8k3" path="res://Scenes/level_2.tscn" id="7_n4vm5"]
+[ext_resource type="PackedScene" uid="uid://b0udr3qjgyf0k" path="res://Scenes/level_4.tscn" id="7_53xsp"]
 
 [sub_resource type="SegmentShape2D" id="SegmentShape2D_ce5me"]
 a = Vector2(-8, 1041)
@@ -39,6 +39,7 @@ offset_left = 651.0
 offset_top = -969.0
 offset_right = 1886.0
 offset_bottom = 912.0
+mouse_filter = 2
 color = Color(0.37413925, 0.37413928, 0.37413922, 1)
 
 [node name="Arrows" type="Sprite2D" parent="." unique_id=1490949383]
@@ -135,7 +136,7 @@ position = Vector2(1831, -792)
 
 [node name="Ship" parent="." unique_id=1192658267 instance=ExtResource("6_c81s1")]
 position = Vector2(-1309, 738)
-next_level = ExtResource("7_n4vm5")
+next_level = ExtResource("7_53xsp")
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1052384789]
 position = Vector2(-26, -215)
