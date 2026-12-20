@@ -62,6 +62,7 @@ func damage():
 	if invincible:
 		return
 	health-=1
+	shake()
 	SoundManager.play(SoundManager.damage)
 	update_health()
 	invincible=true
@@ -98,3 +99,8 @@ func _process(_delta):
 	queue_redraw()
 func _exit_tree():
 	Input.mouse_mode=Input.MOUSE_MODE_VISIBLE
+func shake():
+	for i in range(6):
+		$Camera2D.offset=Vector2(randf_range(-6,6),randf_range(-6,6))
+		await get_tree().create_timer(0.03,false).timeout
+	$Camera2D.offset=Vector2.ZERO
