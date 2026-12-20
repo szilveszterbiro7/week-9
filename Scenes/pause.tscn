@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://csbpyei6xn8ed"]
+
+[ext_resource type="Script" uid="uid://c6cytumn7i43f" path="res://Scenes/pause.gd" id="1_o80xk"]
+
+[node name="Pause" type="CanvasLayer" unique_id=2097721354]
+script = ExtResource("1_o80xk")
+
+[node name="Overlay" type="ColorRect" parent="." unique_id=304680888]
+offset_right = 1166.0
+offset_bottom = 675.0
+color = Color(0, 0, 0, 0.2784314)
+
+[node name="Title" type="Label" parent="." unique_id=1097542822]
+offset_right = 1155.0
+offset_bottom = 66.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 8
+theme_override_constants/shadow_offset_y = 8
+theme_override_constants/outline_size = 15
+theme_override_font_sizes/font_size = 100
+text = "PAUSED"
+horizontal_alignment = 1
+
+[node name="Resume" type="Button" parent="." unique_id=148092340]
+offset_left = 402.0
+offset_top = 244.0
+offset_right = 736.0
+offset_bottom = 326.0
+theme_override_font_sizes/font_size = 35
+text = "Resume"
+
+[node name="Restart" type="Button" parent="." unique_id=1355939505]
+offset_left = 405.0
+offset_top = 377.0
+offset_right = 733.0
+offset_bottom = 461.0
+theme_override_font_sizes/font_size = 35
+text = "Restart"
+
+[node name="MainMenu" type="Button" parent="." unique_id=1521266449]
+offset_left = 406.0
+offset_top = 502.0
+offset_right = 732.0
+offset_bottom = 581.0
+theme_override_font_sizes/font_size = 35
+text = "Back to Menu"

@@ -12,7 +12,7 @@ var music_player=AudioStreamPlayer.new()
 func play(sound):
 	var audio=AudioStreamPlayer.new()
 	audio.stream=sound
-	audio.volume_db=-8
+	audio.volume_db=-15
 	add_child(audio)
 	audio.finished.connect(audio.queue_free)
 	audio.play()
@@ -22,3 +22,4 @@ func _ready():
 	music_player.volume_db=-12
 	add_child(music_player)
 	music_player.play()
+	process_mode=Node.PROCESS_MODE_ALWAYS

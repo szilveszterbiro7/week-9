@@ -19,6 +19,7 @@ func _ready():
 	health=max_health
 	update_health()
 	update_scraps()
+	$HUD/PauseButton.pressed.connect(open_pause)
 func _draw():
 	draw_circle(Vector2.ZERO,12,Color.BLUE)
 	var progress=1-cooldown_left/cooldown
@@ -31,8 +32,6 @@ func _physics_process(delta):
 	if cooldown_left>0:
 		cooldown_left=max(0,cooldown_left-delta)
 		queue_redraw()
-	if Input.is_action_just_pressed("shoot") and cooldown_left<=0:
-		shoot()
 func shoot():
 	SoundManager.play(SoundManager.shoot)
 	var bullet=bullet_s.instantiate()
@@ -72,3 +71,9 @@ func collect_scrap():
 	SoundManager.play(SoundManager.scrap)
 	scraps+=1
 	update_scraps()
+func open_pause():
+	SoundManager.play(SoundManager.click)
+	$Pause.pause()
+func _unhandled_input(event):
+	if event.is_action_pressed("shoot") and cooldown_left<=0:
+		shoot()

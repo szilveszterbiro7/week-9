@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://dklvbvblyj0xr"]
 
 [ext_resource type="Script" uid="uid://46an7v1no3ex" path="res://Scenes/player.gd" id="1_v0iea"]
+[ext_resource type="PackedScene" uid="uid://csbpyei6xn8ed" path="res://Scenes/pause.tscn" id="2_cvnsp"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_v0iea"]
 radius = 12.0
@@ -37,3 +38,13 @@ theme_override_constants/shadow_offset_x = 3
 theme_override_constants/shadow_offset_y = 3
 theme_override_constants/outline_size = 3
 theme_override_font_sizes/font_size = 30
+
+[node name="PauseButton" type="Button" parent="HUD" unique_id=836960535]
+offset_left = 1081.0
+offset_top = 1.0
+offset_right = 1150.0
+offset_bottom = 62.0
+theme_override_font_sizes/font_size = 32
+text = "| |"
+
+[node name="Pause" parent="." unique_id=2097721354 instance=ExtResource("2_cvnsp")]
