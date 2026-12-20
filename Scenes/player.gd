@@ -47,7 +47,6 @@ func damage():
 	health-=1
 	update_health()
 	invincible=true
-	print("Health: ",health)
 	if health<=0:
 		SoundManager.play(SoundManager.death)
 		get_tree().call_deferred("reload_current_scene")
@@ -58,6 +57,7 @@ func damage():
 		modulate.a=1
 		await get_tree().create_timer(0.15).timeout
 	invincible=false
+	SoundManager.play(SoundManager.damage)
 func update_health():
 	health_label.text=""
 	for i in range(health):
