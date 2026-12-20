@@ -1,0 +1,65 @@
+[gd_scene format=3 uid="uid://dsceivt2jwqqy"]
+
+[ext_resource type="Texture2D" uid="uid://d4hlxm5oofer4" path="res://Assets/menu.png" id="1_28flt"]
+
+[node name="MainMenu" type="Control" unique_id=1911452941]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1588940207]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+texture = ExtResource("1_28flt")
+
+[node name="Overlay" type="ColorRect" parent="." unique_id=2078598911]
+layout_mode = 0
+offset_right = 1151.0
+offset_bottom = 648.0
+color = Color(0, 0, 0, 0.23921569)
+
+[node name="Title" type="Label" parent="." unique_id=474518836]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 60.0
+theme_override_colors/font_color = Color(0, 0.42745098, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0.2, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 3
+theme_override_constants/shadow_offset_y = 3
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 40
+text = "SpaceBound"
+horizontal_alignment = 1
+
+[node name="Play" type="Button" parent="." unique_id=1574221048]
+layout_mode = 0
+offset_left = 78.0
+offset_top = 171.0
+offset_right = 340.0
+offset_bottom = 234.0
+
+[node name="Controls" type="Button" parent="." unique_id=240717165]
+layout_mode = 0
+offset_left = 451.0
+offset_top = 173.0
+offset_right = 714.0
+offset_bottom = 236.0
+
+[node name="Exit" type="Button" parent="." unique_id=1554540676]
+layout_mode = 0
+offset_left = 839.0
+offset_top = 179.0
+offset_right = 1079.0
+offset_bottom = 233.0
+
+[node name="ControlsLabel" type="Label" parent="." unique_id=1842896656]
+layout_mode = 0
+offset_left = -41.0
+offset_top = -72.0
+offset_right = 947.0
+offset_bottom = 95.0

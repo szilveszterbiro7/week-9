@@ -19,6 +19,7 @@ func _physics_process(delta):
 func _on_body_entered(body):
 	if body.is_in_group("alien") and not is_queued_for_deletion():
 		body.queue_free()
+		SoundManager.play(SoundManager.alien_death)
 		queue_free()
 	if body is StaticBody2D:
 		queue_free()

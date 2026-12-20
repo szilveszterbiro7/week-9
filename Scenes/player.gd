@@ -34,6 +34,7 @@ func _physics_process(delta):
 	if Input.is_action_just_pressed("shoot") and cooldown_left<=0:
 		shoot()
 func shoot():
+	SoundManager.play(SoundManager.shoot)
 	var bullet=bullet_s.instantiate()
 	var direction=global_position.direction_to(get_global_mouse_position())
 	get_tree().current_scene.add_child(bullet)
@@ -49,6 +50,7 @@ func damage():
 	invincible=true
 	print("Health: ",health)
 	if health<=0:
+		SoundManager.play(SoundManager.death)
 		get_tree().call_deferred("reload_current_scene")
 		return
 	for i in range(5):
@@ -67,5 +69,6 @@ func  update_scraps():
 		scrap_label.text="RETURN TO SHIP"
 		scrap_label.modulate=Color.GREEN
 func collect_scrap():
+	SoundManager.play(SoundManager.scrap)
 	scraps+=1
 	update_scraps()
