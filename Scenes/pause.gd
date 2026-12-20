@@ -14,10 +14,12 @@ func _input(event):
 		else:
 			pause()
 func pause():
+	Input.mouse_mode=Input.MOUSE_MODE_VISIBLE
 	get_tree().paused=true
 	show()
 	$Resume.grab_focus()
 func resume():
+	Input.mouse_mode=Input.MOUSE_MODE_HIDDEN
 	SoundManager.play(SoundManager.click)
 	get_tree().paused=false
 	hide()
