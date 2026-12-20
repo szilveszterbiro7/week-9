@@ -6,6 +6,7 @@ var alien_death=preload("res://Assets/Sounds/alien_death.mp3")
 var death=preload("res://Assets/Sounds/death.mp3")
 var scrap=preload("res://Assets/Sounds/scrap.mp3")
 var music=preload("res://Assets/Sounds/music.mp3")
+var click=preload("res://Assets/Sounds/click.mp3")
 var music_player=AudioStreamPlayer.new()
 
 func play(sound):

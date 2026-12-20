@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="week9"
-run/main_scene="uid://lonuw65jfo31"
+run/main_scene="uid://dsceivt2jwqqy"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 
